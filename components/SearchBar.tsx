@@ -6,7 +6,7 @@ import { View, Image, TextInput } from "react-native";
 interface Props {
   placeholder: string;
   onPress?: () => void;
-  value: string;
+  value?: string;
   onChangeText?: (text: string) => void;
 }
 

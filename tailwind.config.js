@@ -8,7 +8,7 @@ module.exports = {
       colors: {
         primary: "#030014",
         secondary: "#151312",
-        lighjt: {
+        light: {
           100: '#D6C6FF',
           200: '#A8B5DB',
           300: '#9CA4AB',
@@ -17,6 +17,7 @@ module.exports = {
           100: '#221F3D',
           200: "#0F0D23",
         },
+        accent : ""
       },
     },
   },
